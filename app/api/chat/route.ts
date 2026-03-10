@@ -82,7 +82,7 @@ If a question is not related to hair or the salon, politely say:
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "mistralai/mistral-7b-instruct:free",
+        model: "openrouter/auto",
         messages: [systemMessage, { role: "user", content: lastMessage }],
         max_tokens: 500,
         temperature: 0.7,
